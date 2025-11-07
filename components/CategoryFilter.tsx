@@ -54,7 +54,7 @@ const CategoryFilter: React.FC<CategoryFilterProps> = ({ categories, onSelectCat
                                             className="w-full text-left text-gray-300 hover:text-emerald-400 transition-colors pl-4 border-l-2 border-gray-500 hover:border-emerald-500"
                                         >
                                             {subcategory.name}
-                                        </dutton>
+                                        </button>
                                     </li>
                                 ))}
                             </ul>
